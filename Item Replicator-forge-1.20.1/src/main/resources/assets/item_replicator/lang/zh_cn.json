@@ -1,0 +1,9 @@
+{
+  "itemGroup.item_replicator": "物品复制器",
+  "item.item_replicator.ordinary_item_replicator": "普通物品复制器",
+  "item.item_replicator.advanced_item_replicator": "高级物品复制器",
+  "message.item_replicator.no_target": "另一只手必须持有物品！",
+  "message.item_replicator.cannot_copy": "复制失败",
+  "tooltip.item_replicator.ordinary_replicator": "手持时，可复制另一只手的物品（不能复制附魔、下界合金类及高级复制器）",
+  "tooltip.item_replicator.advanced_replicator": "手持时，可复制另一只手的任何物品"
+}

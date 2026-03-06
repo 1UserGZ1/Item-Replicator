@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#O#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:gold_block"
+    },
+    "O": {
+      "item": "item_replicator:ordinary_item_replicator"
+    }
+  },
+  "result": {
+    "item": "item_replicator:advanced_item_replicator",
+    "count": 1
+  }
+}

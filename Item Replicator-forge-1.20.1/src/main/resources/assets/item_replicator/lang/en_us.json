@@ -1,0 +1,9 @@
+{
+  "itemGroup.item_replicator": "Item Replicator",
+  "item.item_replicator.ordinary_item_replicator": "Ordinary Item Replicator",
+  "item.item_replicator.advanced_item_replicator": "Advanced Item Replicator",
+  "message.item_replicator.no_target": "The other hand must hold an item!",
+  "message.item_replicator.cannot_copy": "Copy failed",
+  "tooltip.item_replicator.ordinary_replicator": "Hold to copy the item in your other hand (cannot copy enchanted, netherite, or Advanced Replicator)",
+  "tooltip.item_replicator.advanced_replicator": "Hold to copy any item from your other hand"
+}

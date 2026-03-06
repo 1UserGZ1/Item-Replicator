@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="item_replicator"
+version="1.0.0"
+displayName="物品复制器 (Item Replicator)"
+updateJSONURL=""
+displayURL=""
+logoFile="icon.png"
+credits="DY_XiaoJiaZi"
+authors="DY_XiaoJiaZi"
+description='''
+为Minecraft添加两种物品复制器，灵感来自金铲铲。
+普通复制器：无法复制下界合金及附魔物品。
+高级复制器：可复制任何物品（包括附魔与耐久）。
+'''
+
+[[dependencies.item_replicator]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.item_replicator]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20,1.21)"
+ordering="NONE"
+side="BOTH"

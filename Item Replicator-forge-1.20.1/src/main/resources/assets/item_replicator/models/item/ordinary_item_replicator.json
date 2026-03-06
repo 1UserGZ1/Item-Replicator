@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "item_replicator:item/ordinary_item_replicator"
+  }
+}
